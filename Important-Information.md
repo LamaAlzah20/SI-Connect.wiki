@@ -1,5 +1,5 @@
 Welcome to the SI-Connect wiki!
-# Aboutus 
+# About us 
 
 
 # How to use the program
