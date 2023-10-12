@@ -14,6 +14,8 @@
 
 [set absence information visible](https://github.com/LamaAlzah20/SI-Connect/wiki/Set-absence-information-visible)
 
+[activate live chat](https://github.com/LamaAlzah20/SI-Connect.wiki.git)
+
 # Instructor and Student
 [View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-cours-material)
 
