@@ -2,7 +2,7 @@
 
 [Join group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 [Communicate with instructor live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Communicate-with-instructor-live-chat)
-[Join group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
+[Login](https://github.com/LamaAlzah20/SI-Connect/wiki/Login)
 [Join group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 
 
