@@ -17,6 +17,8 @@
 
 [Creat list](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-list)
 
+[uploud course material](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material)
+
 [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
 
 [Creat exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise)
