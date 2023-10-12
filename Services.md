@@ -13,6 +13,8 @@
 
 [activate live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Activate-live-chat)
 
+[Creat list](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-list)
+
 [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
 
 [Creat exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise)
