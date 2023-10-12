@@ -1,9 +1,12 @@
 # Student
 
 [Join group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
+
 [Communicate with instructor live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Communicate-with-instructor-live-chat)
+
 [Login](https://github.com/LamaAlzah20/SI-Connect/wiki/Login)
-[Join group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
+
+[Solve-exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Solve-exercise)
 
 
 
