@@ -1,7 +1,9 @@
 # Student
 
 [Join group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
-
+[Communicate with instructor live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Communicate-with-instructor-live-chat)
+[Join group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
+[Join group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 
 
 
@@ -14,8 +16,6 @@
 [activate live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Activate-live-chat)
 
 [Creat list](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-list)
-
-[uploud course material](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material)
 
 [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
 
