@@ -8,7 +8,7 @@
 
 
 # Instructor
-
+[Take attendance](https://github.com/LamaAlzah20/SI-Connect.wiki.git)
 
 
 
