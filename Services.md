@@ -10,7 +10,7 @@
 # Instructor
 [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
 
-[Creat exercise](https://github.com/LamaAlzah20/SI-Connect.wiki.git)
+[Creat exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise)
 
 [set absence information visible](https://github.com/LamaAlzah20/SI-Connect/wiki/Set-absence-information-visible)
 
