@@ -12,7 +12,7 @@
 
 [Creat exercise](https://github.com/LamaAlzah20/SI-Connect.wiki.git)
 
-[Take attendance](https://github.com/LamaAlzah20/SI-Connect.wiki.git)
+
 
 
 # Instructor and Student
