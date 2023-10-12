@@ -6,7 +6,7 @@
 
 [Login](https://github.com/LamaAlzah20/SI-Connect/wiki/Login)
 
-[Solve-exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Solve-exercise)
+[Solve exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Solve-exercise)
 
 
 
