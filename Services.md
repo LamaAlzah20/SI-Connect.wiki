@@ -14,7 +14,7 @@
 
 
 # Instructor and Student
-[View course material](https://github.com/LamaAlzah20/SI-Connect.wiki.git)
+[View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-cours-material)
 
 [View absence information](https://github.com/LamaAlzah20/SI-Connect.wiki.git)
 
