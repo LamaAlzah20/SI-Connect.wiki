@@ -1,6 +1,6 @@
 # Table of content
 
-1. [Important information](#Important information)
+1. [Important information](#Important-information)
 
 
 
