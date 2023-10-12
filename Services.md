@@ -13,8 +13,6 @@
 [Creat exercise](https://github.com/LamaAlzah20/SI-Connect.wiki.git)
 
 
-
-
 # Instructor and Student
 [View course material](https://github.com/LamaAlzah20/SI-Connect.wiki.git)
 
