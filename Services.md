@@ -23,6 +23,8 @@
 
 [Disable live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-lived-chat)
 
+[View group](https://github.com/LamaAlzah20/SI-Connect/wiki/View-group)
+
 
 # Instructor and Student
 [View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-cours-material)
