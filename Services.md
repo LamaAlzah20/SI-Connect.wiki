@@ -8,13 +8,15 @@
 
 
 # Instructor
-[Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
-
-[Creat exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise)
 
 [set absence information visible](https://github.com/LamaAlzah20/SI-Connect/wiki/Set-absence-information-visible)
 
 [activate live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Activate-live-chat)
+
+[Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
+
+[Creat exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise)
+
 
 # Instructor and Student
 [View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-cours-material)
