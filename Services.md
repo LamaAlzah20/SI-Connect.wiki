@@ -22,6 +22,8 @@
 
 [uploud course material](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material)
 
+[creat group](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-group)
+
 [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
 
 [Creat exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise)
