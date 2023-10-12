@@ -19,4 +19,4 @@
 
 [View absence information](https://github.com/LamaAlzah20/SI-Connect/wiki/View-absence-information)
 
-[View exercise](https://github.com/LamaAlzah20/SI-Connect.wiki.git)
+[View exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/View-exercise)
