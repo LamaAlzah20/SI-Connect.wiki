@@ -17,6 +17,8 @@
 
 [Creat exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise)
 
+[Disable live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-lived-chat)
+
 
 # Instructor and Student
 [View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-cours-material)
