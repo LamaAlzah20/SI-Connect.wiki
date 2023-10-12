@@ -1,3 +1,3 @@
-Welcome to the SI-Connect wiki!
-
 # Table of content
+
+1. [Important information](#introduction)
