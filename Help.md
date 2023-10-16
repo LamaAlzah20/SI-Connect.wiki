@@ -1,6 +1,4 @@
 # Contact us
-|Mobile number |      |
-               |      |
-| Email        |      |
-               |      |
+|col1 | col2  |
+
 # Common questions 
