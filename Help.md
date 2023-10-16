@@ -1,5 +1,5 @@
 # Contact us
-|col1 | col2  |
- -----|  -----|
+| Mobile number | Eamil |
+----------------|-------|
 
 # Common questions 
