@@ -4,7 +4,9 @@ If you have any questions and you need to ask your instructor you can communicat
 
 # prerequisites
 
- 
+* You have to log in first.
+
+* You must be taking the course.
 
 # steps
 
