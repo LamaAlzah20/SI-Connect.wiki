@@ -6,7 +6,8 @@ As a new student, you can Join the course groups that the instructors created. T
 
 # Prerequisites
 
-You have to log in first. 
+* You have to log in first. 
+* You must have invitations from the instructor 
 
 # Steps
 
