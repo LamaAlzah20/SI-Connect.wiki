@@ -15,6 +15,7 @@ If you have any questions and you need to ask your instructor you can communicat
 
 # Results
 
+The result is displayed as a page with the instructor's name and a chat box.
 
  
 # example
