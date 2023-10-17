@@ -20,4 +20,4 @@ The result when the student joins the group.
 
 # Example
 
-<img src="C:\Users\LAMA\Desktop\Screenshot 2023-10-17 212521.png">
+
