@@ -10,7 +10,7 @@ You Must have an assigned email and password from the university .
 3. Press login button
 
 # Result
-The result of displaying home page.
+The result is displaying home page.
 
 
 # Example
