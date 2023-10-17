@@ -20,5 +20,5 @@ The result when the student joins the group.
 
 # Example
 
-![Example1](Screenshot 2023-10-17 212622)
+[[C:\Users\LAMA\Desktop\Screenshot 2023-10-17 212622.png.|Example1]]
 
