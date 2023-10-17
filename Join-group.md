@@ -10,7 +10,7 @@ You have to log in first.
 
 # Steps
 
-1. Chose course 
+1. Choose the course.
 
 2. Open Group
 
@@ -29,5 +29,5 @@ The result is when the student joins the group.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 
- ** You can go back to the previous page, [Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) **
+ ** You can go back to the Services page, [Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) **
 
