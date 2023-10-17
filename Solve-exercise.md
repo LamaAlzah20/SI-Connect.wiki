@@ -9,3 +9,7 @@ As a student. You can Access and solve the exercises that the instructor uploade
 # Results 
 
 # example
+<img width="126" alt="لقطة شاشة 2023-10-18 000638" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/3d3ee87c-9521-46e0-9d70-db77175354bb">
+<img width="127" alt="لقطة شاشة 2023-10-18 001043" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/d5bc9bb0-1449-4735-8e06-d24dd19441aa">
+<img width="125" alt="لقطة شاشة 2023-10-18 001139" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/428691db-330a-4b81-9580-f57a566fbe9e">
+
