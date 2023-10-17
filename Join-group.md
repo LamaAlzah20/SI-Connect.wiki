@@ -27,5 +27,5 @@ The result is when the student joins the group.
 <img width="150" alt="Screenshot 2023-10-17 212622" src="https://github.com/LamaAlzah20/SI-Connect/assets/143488673/d8c2be03-8280-4350-8736-fe7e0778e87c">
 
 
-You can go back to the previous page, click here
+You can go back to the previous page, [Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Login)
 
