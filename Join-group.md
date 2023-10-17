@@ -10,7 +10,7 @@ You have to log in first.
 
 # Steps
 
-1. Choose the course.
+1. Choose the course you’ve been invited to.
 
 2. Open Group
 
