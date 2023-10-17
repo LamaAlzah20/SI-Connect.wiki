@@ -1,3 +1,4 @@
+
 # Summary 
 
 If you have any questions and you need to ask your instructor you can communicate with them by online live chat.  
@@ -21,3 +22,5 @@ The result is displayed as a page with the instructor's name and a chat box.
 
  
 # example
+
+![2AB4E9CB-671F-4D49-87FF-34414AD075AF](https://github.com/LamaAlzah20/SI-Connect/assets/143488673/bd6f23dd-4586-4f54-9b4e-02dc5928828a)
