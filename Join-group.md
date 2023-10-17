@@ -18,10 +18,14 @@ You have to log in first.
 
 # Result
 
-The result when the student joins the group.
+The result is when the student joins the group.
 
 # Example
 
 <img width="150" alt="Screenshot 2023-10-17 212521" src="https://github.com/LamaAlzah20/SI-Connect/assets/143488673/dbbf73ba-7cb1-47fa-9eab-fcad0619ea97">
 
 <img width="150" alt="Screenshot 2023-10-17 212622" src="https://github.com/LamaAlzah20/SI-Connect/assets/143488673/d8c2be03-8280-4350-8736-fe7e0778e87c">
+
+
+You can go back to the previous page, click here
+
