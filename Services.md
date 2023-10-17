@@ -1,6 +1,6 @@
 # Student
 
-[Login](https://github.com/LamaAlzah20/SI-Connect/wiki/Login)
+[Login](https://github.com/LamaAlzah20/SI-Connect/wiki/Log-in)
 
 [Join group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 
