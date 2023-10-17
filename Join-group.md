@@ -10,10 +10,15 @@ You have to log in first.
 
 1. Chose course 
 
-2. Open group
+2. Open Group
 
-3. Join group
+3. Join Group
 
 # Result
 
+The result when the student joins the group.
+
 # Example
+
+![Example1](Screenshot 2023-10-17 212622)
+
