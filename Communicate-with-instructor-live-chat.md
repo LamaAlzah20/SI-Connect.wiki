@@ -1,9 +1,20 @@
 # Summary 
 
-# prerequisites 
+If you have any questions and you need to ask your instructor you can communicate with them by online live chat.  
+
+# prerequisites
+
+ 
 
 # steps
 
-# Results 
+1. Choose the course you want to communicate with its instructor
+2. Enter live chat 
+3. Type the question you want to ask your instructor in the chat box
+4. press sent 
 
+# Results
+
+
+ 
 # example
