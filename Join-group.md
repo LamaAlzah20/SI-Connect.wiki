@@ -8,7 +8,7 @@ As a new student, you can Join the course groups that the instructors created. T
 
 * You have to log in first. 
 * You must be taking this course 
-* You must have invitations from the instructor 
+* The group should be already created by the instructor.
 
 # Steps
 
