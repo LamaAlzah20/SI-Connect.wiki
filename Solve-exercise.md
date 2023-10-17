@@ -7,11 +7,11 @@ As a student. You can access and solve the exercises that the instructor uploade
 * your instructor should have uploaded the exercise
 
 # steps
-* Choose course 
-* Choose the course you are supposed to solve
-* View exercise
-* Solve exercise
-* To send your answer press **Submit** 
+1. Choose Course 
+2. Choose the course you are supposed to solve
+3. View exercise
+4. Solve exercise
+5. To send your answer click on **Submit** 
 
 
 # Results 
