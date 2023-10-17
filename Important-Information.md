@@ -1,6 +1,6 @@
 # About us 
 
-Welcome to SI-Connect. It is a software directed for both instructors and students that provides services to help make their academic activities easier.
+Welcome to SI-Connect.
 
 # How to use the program
 
