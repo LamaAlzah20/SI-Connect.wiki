@@ -1,12 +1,21 @@
 # Summary 
-As a student. You can Access and solve the exercises that the instructor uploaded 
+As a student. You can access and solve the exercises that the instructor uploaded 
+
 # prerequisites 
-* You must login program
+* You must log in to the program
 * You must be taking this course 
-* your instructor should have uploaded exercise
+* your instructor should have uploaded the exercise
+
 # steps
+* Choose course 
+* Choose the course you are supposed to solve
+* View exercise
+* Solve exercise
+* To send your answer press **Submit** 
+
 
 # Results 
+The exercise page Must appear so you can solve the exercise and submit it.
 
 # example
 <img width="126" alt="لقطة شاشة 2023-10-18 000638" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/3d3ee87c-9521-46e0-9d70-db77175354bb">
