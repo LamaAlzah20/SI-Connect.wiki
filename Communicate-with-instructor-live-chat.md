@@ -26,6 +26,6 @@ The result is displayed as a page with the instructor's name and a chat box.
 
 
 <img width="150" alt="لقطة شاشة 2023-10-17 234928" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/97ff9993-451b-4887-b83b-1b89a4449cae">
-<img width="126" alt="لقطة شاشة 2023-10-17 235041" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/b14ac162-d104-4636-8714-64904232c813">
+<img width="130" alt="لقطة شاشة 2023-10-17 235041" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/b14ac162-d104-4636-8714-64904232c813">
 
 
