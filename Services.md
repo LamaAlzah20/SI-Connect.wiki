@@ -18,7 +18,7 @@
 
 [activate live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Activate-live-chat)
 
-[Disable live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-lived-chat)
+[Disable live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-live-chat)
 
 [Creat list](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-list)
 
