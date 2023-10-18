@@ -11,7 +11,7 @@ There should be an active live chat
 1. Disable lived chat
 
 # Result
-
+live chat disappears, also the instructor and students can no longer able to communicate with each other.
 
 
 # Example
