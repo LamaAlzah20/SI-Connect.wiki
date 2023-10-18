@@ -9,5 +9,5 @@ You can creat group for each class you are instructing
 4. Creat group
 
 # Results 
-
+groups are created, and students can join them
 # example
