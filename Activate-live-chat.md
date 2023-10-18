@@ -12,6 +12,6 @@ When you Activate live chat you are allowing your students to communicate with y
 
 
 # Results 
-live chat appears also the instructor and students should be able to communicate with each other.
+live chat appears, also the instructor and students should be able to communicate with each other.
 
 # example
