@@ -5,7 +5,7 @@ You can creat group for each class you are instructing
 # steps
 1. Choose course you are instructing 
 2. Choose class
-3. how many groups you want to creat
+3. Choose how many groups you want to creat
 4. Creat group
 
 # Results 
