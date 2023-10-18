@@ -6,7 +6,7 @@ This task allows your students to view absence information.
 # steps
 1. Choose the course
 2. Choose that had the absent students
-3. Set absence information visible
+3. Set absence information visible for absent students 
 # Results 
 
 # example
