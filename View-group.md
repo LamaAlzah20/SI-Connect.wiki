@@ -14,3 +14,11 @@ A page containing all the groups will appear you should be able to choose the gr
 
 # example
 <img width="160" alt="SCREN8" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/65d43f85-e6e6-4caf-8083-fe8b0a33518c">
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+
+ **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) to go back to the `Services` page.**
+
+
