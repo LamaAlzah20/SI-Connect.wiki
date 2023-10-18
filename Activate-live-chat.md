@@ -1,3 +1,5 @@
+
+<img width="168" alt="SCREN5" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/076f7d06-b55e-4e1b-ac03-faeff893760e">
 # Summary 
 When you Activate live chat you are allowing your students to communicate with you 
 
@@ -18,6 +20,7 @@ live chat appears, also the instructor and students should be able to communicat
 
 
 
+<img width="168" alt="SCREN5" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/3fe2dca2-5ca1-4c1a-8d5e-531fd1d9b576">
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
