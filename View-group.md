@@ -13,7 +13,8 @@ You Must create a group
 A page containing all the groups will appear you should be able to choose the group you want to view.
 
 # example
-<img width="160" alt="SCREN8" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/65d43f85-e6e6-4caf-8083-fe8b0a33518c">
+<img width="160" alt="SCREN9" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/0ad95fa6-1865-4a11-9026-ba00edb35571">
+
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
