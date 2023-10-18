@@ -15,3 +15,9 @@ live chat disappears, also the instructor and students can no longer able to com
 
 
 # Example
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+ **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) to go back to the `Services` page.**
