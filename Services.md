@@ -18,6 +18,8 @@
 
 [activate live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Activate-live-chat)
 
+[Disable live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-lived-chat)
+
 [Creat list](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-list)
 
 [uploud course material](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material)
@@ -28,7 +30,6 @@
 
 [Creat exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise)
 
-[Disable live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-lived-chat)
 
 [View group](https://github.com/LamaAlzah20/SI-Connect/wiki/View-group)
 
