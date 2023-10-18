@@ -7,7 +7,7 @@ When you Activate live chat you are allowing your students to communicate with y
 # prerequisites 
 
 # steps
-1. Choose the course you’re instructing  
+1. Choose Course 
 2. Choose class
 3. Enable live chat 
 4. Type the text in the chat box
