@@ -15,3 +15,11 @@ When you Activate live chat you are allowing your students to communicate with y
 live chat appears, also the instructor and students should be able to communicate with each other.
 
 # example
+
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+
+ **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) to go back to the `Services` page.**
