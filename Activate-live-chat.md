@@ -23,6 +23,6 @@ live chat appears, also the instructor and students should be able to communicat
 
 <img width="160" alt="SCREN5" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/3fe2dca2-5ca1-4c1a-8d5e-531fd1d9b576">
 
-
+-----------------------------------------------------------------------------------------------------------------------------------------
 
  **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) to go back to the `Services` page.**
