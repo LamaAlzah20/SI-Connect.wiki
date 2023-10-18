@@ -4,11 +4,10 @@ This task allows your students to view absence information.
 # prerequisites 
 
 # steps
-1. Choose the course you’re instructing  
-2. Choose the class that have the absent students
+1. Choose Course  
+2. Choose the class
 3. Press set visible button
-4. Choose the name of the absent student
-5. Set absence information visible for absent student
+4. Set absence information visible for student
 # Results 
 
 # example
