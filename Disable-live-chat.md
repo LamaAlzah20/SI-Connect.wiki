@@ -6,7 +6,7 @@ The instructor can turn of live chat
 There should be an active live chat
 
 # Steps
-1. Choose the course you’re instructing  
+1. Choose the course
 2. Choose class
 3. Disable lived chat
 
