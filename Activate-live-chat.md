@@ -5,8 +5,11 @@ When you Activate live chat you are allowing your students to communicate with y
 
 # steps
 1. Choose Course  
-2. Choose class 
-3. Enable live chat
+2. Choose class
+3. Enable live chat 
+4. Type the text in the chat box
+5. press sent 
+
 
 # Results 
 
