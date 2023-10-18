@@ -1,5 +1,5 @@
 # Summary
-The instructor can close live chat
+The instructor can turn of live chat
 
 
 # Prerequisites
