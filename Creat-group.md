@@ -12,6 +12,8 @@ You can creat group for each class you are instructing
 groups are created, and students can join them
 # example
 
+<img width="171" alt="SCREN6" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/69ae3812-9916-47a2-b71a-65f366ffdbb0">
+<img width="164" alt="SCREN7" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/9ac7ac44-a4d2-4dac-8332-1b598b6a7e5b">
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
