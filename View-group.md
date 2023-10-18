@@ -1,8 +1,12 @@
 # Summary 
-
+You can creat group for each class you are instructing
 # prerequisites 
 
 # steps
+1. Choose course you are instructing 
+2. Choose class
+3. how many groups you want to creat
+4. Creat group
 
 # Results 
 
