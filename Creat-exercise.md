@@ -12,5 +12,6 @@ You can create exercises for students to solve
 >For more information [click here](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information)
 
 # Results 
+exercises will be applauded for students to solve.
 
 # Example
