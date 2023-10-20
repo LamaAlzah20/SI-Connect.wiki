@@ -6,7 +6,7 @@ There should be an uploaded content
 1. Choose the course you want to view its material 
 2. Choose the class with uploaded content.**This step is required for instructors only**
 3. Choose the file you like to view 
-4. You can download the file **if you are allowed to**, or just view it
+4. You can download the file **if you are allowed to**, or you can just view it
 # Results 
 
 # example
