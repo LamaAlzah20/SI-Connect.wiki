@@ -12,7 +12,7 @@ As a student, you can access and solve the exercises that the instructor uploade
 2. Choose the exercise you are supposed to solve
 3. View the exercise
 4. Solve exercise
->Hoe to view and solve exercise, go to the 
+>How to view and solve an exercise?, go to [More information](https://github.com/LamaAlzah20/SI-Connect/wiki/Help) 
 5. Click the **Submit** button to send your answer.
 
 
