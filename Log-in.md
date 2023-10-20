@@ -3,7 +3,7 @@
 As a new student, you can log in to the program, this helps you to access the program and its services like course material and much more.
 
 # Prerequisites
-You Must have an assigned email and password from your university.
+* You Must have an assigned email and password from your university.
 
 [Click here for **More information**](https://github.com/LamaAlzah20/SI-Connect/wiki/Help)
 
