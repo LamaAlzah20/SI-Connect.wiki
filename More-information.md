@@ -11,7 +11,7 @@ aa
 
 
 
-If you need more help you can cntact with us on this [Email Adderss](mailto:Layan-mmon2003@hotmail.com) or on [phone number](tel:+966558698822) 
+If you need more help, you can contact us at this [Email address](mailto:Layan-mmon2003@hotmail.com) 
 
 
 
