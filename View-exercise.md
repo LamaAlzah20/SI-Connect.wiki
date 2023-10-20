@@ -2,7 +2,7 @@
 
 In this task, both the student and instructor can view the exercises. 
 
-# Prerequisites
+# *Prerequisites*
 The exercises must be uploaded by the instructor 
 
 # Step
