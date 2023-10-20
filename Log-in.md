@@ -7,9 +7,11 @@ You Must have an assigned email and password from your university.
 
 [Click here for **More information**](https://github.com/LamaAlzah20/SI-Connect/wiki/Help)
 
-# Step
+# Steps
 1. Enter the university email address that was created by the university and consists of letters and numbers that represent the student’s university number.
+
 2. Enter the university email password that you created, which must be appropriate in order to avoid making mistakes
+
 3. Press login button
  
 # Result
