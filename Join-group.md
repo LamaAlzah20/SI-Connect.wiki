@@ -14,7 +14,8 @@ As a new student, you can Join the course groups the instructors created. This h
 
 1. Choose the course you’ve been invited to its group.
 
-2. Open Group field >[For More information](https://github.com/LamaAlzah20/SI-Connect/wiki/Services)
+2. Open Group field 
+>[For More information](https://github.com/LamaAlzah20/SI-Connect/wiki/Help)
 
 3. Join the Group, and choose the group number that matches your class number. 
 
