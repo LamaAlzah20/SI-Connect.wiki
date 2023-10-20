@@ -5,7 +5,7 @@ As a new student, you can log in to the program, this helps you to access the pr
 You Must have an assigned email and password from the university.
 
 # Step
-1. Enter your university email.
+1. Enter the university email address that was created by the university and consists of letters and numbers that represent the student’s university number.
 2. Enter your university email password. 
 3. Press login button
 
