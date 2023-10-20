@@ -2,11 +2,13 @@
 In this task, both the student and instructor can view course material (content)
 # prerequisites 
 There should be an uploaded content 
-# steps
+# Steps
 1. Choose the course you want to view its material 
 2. Choose the class with uploaded content.**This step is required for instructors only**
 3. Choose the file you like to view 
 4. You can download the file **if you are allowed to**, or you can just view it
-# Results 
 
-# example
+# Result 
+View and download course material.
+
+# Example
