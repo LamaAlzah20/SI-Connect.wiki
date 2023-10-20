@@ -4,22 +4,15 @@ You can upload content for students to view or download
 You should have content to display to students 
 # steps
 
-1. Choose course you want to upload material to
+1. Choose the course you want to upload material to
 2. Choose class
-3. Press upload material button
-
-Don’t know what upload material is?
-4. Choose file you want to upload  
-
-Don’t know how to upload file?
-
+3. Press the upload material button
+4. Choose the file you want to upload  
 5. Choose if you want to allow to download material or not
-
-Want to know how to allow download?
 6. Press upload button
 
 # Results 
-The course material will be uploaded and you can view them and download them if you allowed to
+The course material will be uploaded, and you can view and download it if you are allowed to
 
 # example
 <img width="167" alt="Scren11" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/61eb9c84-bef0-4ab3-82b0-1f08974b6ca7">
