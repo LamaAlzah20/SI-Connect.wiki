@@ -11,6 +11,7 @@ You should have content to display to students
 5. Press upload button
 
 # Results 
+The course material will be uploaded and you can view them and download them if you allowed to
 
 # example
 <img width="167" alt="Scren11" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/61eb9c84-bef0-4ab3-82b0-1f08974b6ca7">
