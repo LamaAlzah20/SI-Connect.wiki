@@ -6,6 +6,6 @@
 
 3. [help](https://github.com/LamaAlzah20/SI-Connect/wiki/Help)
 
-4. [References]https://github.com/LamaAlzah20/SI-Connect/wiki/References
+4. [References](https://github.com/LamaAlzah20/SI-Connect/wiki/References)
 
 5. [Error page](https://github.com/LamaAlzah20/SI-Connect/wiki/Error-page/_edit)
