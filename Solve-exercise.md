@@ -12,8 +12,8 @@ As a student, you can access and solve the exercises that the instructor uploade
 2. Choose the exercise you are supposed to solve
 3. View the exercise
 4. Solve exercise
->How to view and solve an exercise?, go to [More information](https://github.com/LamaAlzah20/SI-Connect/wiki/Help) 
-5. Click the **Submit** button to send your answer.
+>How to view and solve an exercise?, go to [More information](https://github.com/LamaAlzah20/SI-Connect/wiki/Help)
+5. Click the **Submit** button to send your answer
 
 
 # Results 
