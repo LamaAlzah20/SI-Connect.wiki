@@ -19,3 +19,8 @@ exercises will be applauded for students to solve.
 <img width="166" alt="SCREN13" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/40921eeb-14d9-49d5-85ff-671e8eb29a2c">
 <img width="174" alt="SCREN14" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/4f954753-2f58-4ae3-8d27-cc4891857e78">
 <img width="178" alt="SCREN15" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/0c12d29e-7ce3-403c-aa38-51e817613623">
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+ **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) to go back to the `Services` page.**
