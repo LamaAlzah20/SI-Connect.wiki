@@ -1,9 +1,11 @@
 # Summary 
-
+In this task both student and instructor can view course material (content)
 # prerequisites 
-
+There should be an uploaded content 
 # steps
-
+1. Choose course you want to view material 
+2. Choose the class with uploaded content (this step is required for instructor)
+3. 
 # Results 
 
 # example
