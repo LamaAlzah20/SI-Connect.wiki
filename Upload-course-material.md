@@ -10,8 +10,8 @@ You should have content to display to students
 3. Press the upload material button
 4. Choose the file you want to upload  
 5. Choose if you want to allow to download material or not
-6. Press upload button
-
+6. Press upload button 
+>for more information in step 3-6**Clik here**[More information](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information) 
 # Results 
 The course material will be uploaded, and you can view and download it if you are allowed to
 
