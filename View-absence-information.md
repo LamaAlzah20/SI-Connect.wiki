@@ -6,7 +6,7 @@ In this task, both the student and instructor can view absence information
 * The instructor has set absence information visible for student
 # steps
 1. Choose course you want to view absence information 
-2. Choose cl
+2. Choose class (thi
 # Results 
 
 # example
