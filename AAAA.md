@@ -4,7 +4,7 @@
 
 2. [services](https://github.com/LamaAlzah20/SI-Connect/wiki/Services)
 
-3. [more informaion](https://github.com/LamaAlzah20/SI-Connect/wiki/Help)
+3. [information](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information)
 
 4. [References](https://github.com/LamaAlzah20/SI-Connect/wiki/References)
 
