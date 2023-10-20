@@ -1,8 +1,10 @@
 # Summary 
-You can download a list of students name in specific class you are instructing
+You can download a list of student's names in specific classes you are instructing
 # prerequisites 
 
 # steps
+1. Choose a course to create a list for
+1. Choose the class you want to 
 
 # Results 
 
