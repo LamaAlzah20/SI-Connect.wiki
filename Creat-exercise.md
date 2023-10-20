@@ -8,7 +8,7 @@ You can create exercises for students to solve
 2. Choose the class you want to upload exercises to
 3. Write questions
 4. Choose if you want auto-correct for your questions or not
->For more information
+>For more information [click here](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information)
 
 # Results 
 
