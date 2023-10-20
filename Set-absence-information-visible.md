@@ -2,7 +2,7 @@
 This task allows your students to view absence information.
 
 # prerequisites 
-
+You must take the student's absence and attendance to have absence information. 
 # steps
 1. Choose the Course you want the student to view their absence information.
 2. Choose the class 
@@ -10,7 +10,7 @@ This task allows your students to view absence information.
 4. Set absence information visible to the student
 
 # Results 
-
+Absence information appears to the students. 
 # example
 <img width="160" alt="SCREN1" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/c3a41755-ddc3-4cef-8da1-de2bc56a1409">
 <img width="150" alt="SCREN2" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/b6e93b32-97f2-4fcc-b26b-52be7b54d3ce">
