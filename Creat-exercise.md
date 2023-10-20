@@ -15,7 +15,7 @@ You can create exercises for students to solve
 exercises will be applauded for students to solve.
 
 # Example
-<img width="169" alt="SCREN12" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/7ee08139-c481-4daf-9bb6-72d59ce2babb">
+<img width="166" alt="SCREN12" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/7ee08139-c481-4daf-9bb6-72d59ce2babb">
 <img width="174" alt="SCREN13" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/40921eeb-14d9-49d5-85ff-671e8eb29a2c">
 <img width="174" alt="SCREN14" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/4f954753-2f58-4ae3-8d27-cc4891857e78">
 <img width="178" alt="SCREN15" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/0c12d29e-7ce3-403c-aa38-51e817613623">
