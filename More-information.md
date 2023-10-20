@@ -1,9 +1,8 @@
-# More information
 
 ### Log in 
 aaa
 
-### Join group
+### Join Group
 
 aa
 
@@ -13,6 +12,7 @@ aa
 
 
 # Contact us
+
 | Email | Mobile Number |
 ----------------|-------|
 | [Email Adderss](mailto:Layan-mmon2003@hotmail.com)| +966558698822 |
