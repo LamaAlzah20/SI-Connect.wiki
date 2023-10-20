@@ -18,5 +18,5 @@ Exercise page appears
 
 # *Example*
 <img width="166" alt="SCREN19" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/9930da05-634a-4090-a7d4-fdccac8f31bb">
-<img width="168" alt="SCREN20" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/a204f3d1-9036-4526-abd4-ace8723eec09">
+<img width="176" alt="SCREN20" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/a204f3d1-9036-4526-abd4-ace8723eec09">
 
