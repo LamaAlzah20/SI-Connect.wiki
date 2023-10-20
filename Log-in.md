@@ -13,6 +13,8 @@ You Must have an assigned email and password from your university.
 2. Enter the university email password that you created, which must be appropriate in order to avoid making mistakes
 
 3. Press login button
+
+if something went wrong with you email or your password check the error page
  
 # Result
 The result is displaying the **home page**.
