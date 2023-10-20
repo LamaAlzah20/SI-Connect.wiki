@@ -7,6 +7,9 @@ You can take student attendants by scanning the student barcode.
 # steps
 1. Choose the Course you are lecturing on at the time.
 2. Choose the class you want to take attendance at the time. 
+3. Set lateness time
+4. Scan the student barcode that has student information. 
+5. Check barcode
 # Results 
 
 # example
