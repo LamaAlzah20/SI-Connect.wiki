@@ -5,4 +5,5 @@
 2. [services](https://github.com/LamaAlzah20/SI-Connect/wiki/Services)
 
 3. [help](https://github.com/LamaAlzah20/SI-Connect/wiki/Help)
-4. 
+
+4. [Error page](https://github.com/LamaAlzah20/SI-Connect/wiki/Error-page/_edit)
