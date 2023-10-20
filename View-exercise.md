@@ -18,3 +18,4 @@ Exercise page appears
 
 # *Example*
 <img width="166" alt="SCREN19" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/9930da05-634a-4090-a7d4-fdccac8f31bb">
+Assma is a student want to view the Mathematics exercise    
