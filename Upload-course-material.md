@@ -7,8 +7,11 @@ You should have content to display to students
 1. Choose course you want to upload material to
 2. Choose class
 3. Press upload material button
+Don’t know what upload material is?
 4. Choose file you want to upload  
+Don’t know how to upload file?
 5. Choose if you want to allow to download material or not
+Want to know how to allow download?
 6. Press upload button
 
 # Results 
