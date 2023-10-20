@@ -1,8 +1,14 @@
 # Summary 
+You can create exercises for students to solve
 
 # prerequisites 
 
 # steps
+1. Choose the course you want to create exercises for
+2. Choose the class you want to upload exercises to
+3. Write questions
+4. Choose if you want auto-correct for your questions or not
+>For more information
 
 # Results 
 
