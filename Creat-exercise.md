@@ -1,9 +1,9 @@
 # Summary 
 You can create exercises for students to solve
 
-# prerequisites 
+# Prerequisites 
 
-# steps
+# Steps
 1. Choose the course you want to create exercises for
 2. Choose the class you want to upload exercises to
 3. Write questions
@@ -12,4 +12,4 @@ You can create exercises for students to solve
 
 # Results 
 
-# example
+# Example
