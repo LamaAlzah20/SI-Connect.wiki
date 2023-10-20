@@ -7,7 +7,6 @@ If you have any questions and you need to ask your instructor, you can communica
 # prerequisites
 
 * You have to log in first.
-
 * You'll need to be taking the course you want to communicate with its instructor.
 
 # steps
