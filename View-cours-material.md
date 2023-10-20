@@ -4,7 +4,7 @@ In this task both student and instructor can view course material (content)
 There should be an uploaded content 
 # steps
 1. Choose course you want to view material 
-2. Choose the class with uploaded content (**this step is required for instructor only**)
+2. Choose the class with uploaded content **(this step is required for instructor only)**
 3. 
 # Results 
 
