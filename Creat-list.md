@@ -1,23 +1,24 @@
-# Summary 
+# *Summary* 
 
 You can download a list of student's names in specific classes you are instructing.
 
-# Prerequisites 
+# *Prerequisites* 
+
 * The list file must be available to download 
-# Steps
+
+# *Steps*
+
 1. Choose a course
 2. Choose the class you want to create a list for 
 3. Choose the Create List field
 
-# Results
+# *Results*
  
 The file will be downloaded.
 
-# Example
+# *Example*
 
 ![WhatsApp_Image_2023-10-21_at_04 00 46_c10acd1e-removebg-preview](https://github.com/LamaAlzah20/SI-Connect/assets/143488673/29ccbae9-bd6c-4a22-a232-9f399bc2232e)
-
-
 
 
 -----------------------------------------------------------------------------------------------------------------------------------------
