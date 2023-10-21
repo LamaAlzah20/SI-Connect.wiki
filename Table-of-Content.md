@@ -13,7 +13,7 @@
     8. [Create group](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-group)
     8. [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
     8. [Create exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-exercise)
-8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
+    8. [View group](https://github.com/LamaAlzah20/SI-Connect/wiki/View-group)
 8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 
