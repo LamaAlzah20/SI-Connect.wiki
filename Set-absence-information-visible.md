@@ -18,6 +18,11 @@ Absence information appears to the students.
 <img width="160" alt="SCREN3" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/3ee1ea2b-4842-443c-82e0-7942ef473083">
 <img width="160" alt="SCREN4" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/7b1acf40-0b58-40e9-8ed1-44b09b0f6dff">
 
+Hanan is an instructor who wants to set absence information visible for her student's names; this is how she creates it
+1. Choose the Mathematics course
+2. Choose class 1 
+3. press the set set visible button 
+
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 
