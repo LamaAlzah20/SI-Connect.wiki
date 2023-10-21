@@ -1,7 +1,7 @@
 
 ### Solve exercise
 
-
+**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) to go back to the `Solve exercise` page.**
 ### Upload course material
 
 
