@@ -2,7 +2,8 @@
 This task allows your students to view absence information.
 
 # *Prerequisites* 
-* You must take the student's absence and attendance to have absence information. 
+* You must take the student's absence and attendance to have absence information.
+ 
 # steps
 1. Choose the Course you want the student to view their absence information.
 2. Choose the class 
