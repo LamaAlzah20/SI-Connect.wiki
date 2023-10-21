@@ -9,3 +9,5 @@
 4. [References](https://github.com/LamaAlzah20/SI-Connect/wiki/References)
 
 5. [Error page](https://github.com/LamaAlzah20/SI-Connect/wiki/Error-page/_edit)
+
+6.[Frequency Asked Questions](https://github.com/LamaAlzah20/SI-Connect/wiki/Frequency-Asked-Questions)
