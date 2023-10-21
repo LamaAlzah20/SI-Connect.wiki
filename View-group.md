@@ -5,7 +5,7 @@ You can view the groups you’ve created
 * You Must create a group
 
 # *Steps*
-1. Choose Course
+1. Choose the Course
 1. choose the class you want to view the group of
 1. view group
 
