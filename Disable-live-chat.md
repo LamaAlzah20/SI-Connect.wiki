@@ -21,6 +21,7 @@ live chat turns off.
 # *Example*
 
 Hanan is an instructor and she is turning off the live chat after she answered her students questions 
+
 -----------------------------------------------------------------------------------------------------------------------------------------
 
  **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) to go back to the `Services` page.**
