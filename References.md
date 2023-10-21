@@ -23,5 +23,3 @@ How to use the program:
 
 
 <img width="398" alt="image5" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/74784130-feab-45d1-8bfd-8cdfca748674">
-
-
