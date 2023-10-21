@@ -1,6 +1,7 @@
 # *Summary* 
 You can create a group for each class you are instructing
-# prerequisites 
+
+# *Prerequisites* 
 
 # *Steps*
 1. Choose the course you are instructing 
@@ -10,6 +11,7 @@ You can create a group for each class you are instructing
 
 # *Results* 
 groups are created, and students can join them
+
 # *Example*
 
 <img width="171" alt="SCREN6" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/69ae3812-9916-47a2-b71a-65f366ffdbb0">
