@@ -28,7 +28,7 @@
 
 [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
 
-[Create exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise)
+[Create exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-exercise)
 
 [View group](https://github.com/LamaAlzah20/SI-Connect/wiki/View-group)
 
