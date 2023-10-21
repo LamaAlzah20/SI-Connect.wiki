@@ -14,8 +14,9 @@ In this task, both the student and instructor can view course material (content)
 View and download course material.
 
 # Example
-![WhatsApp_Image_2023-10-21_at_14 03 22_33c5b014-removebg-preview](https://github.com/LamaAlzah20/SI-Connect/assets/143488673/b803a039-d2f8-49d5-a5b4-c6dc0a780c2d)
+![WhatsApp_Image_2023-10-21_at_14 13 09_91a07a49-removebg-preview](https://github.com/LamaAlzah20/SI-Connect/assets/143488673/48f9e5b1-cffb-415f-a0b6-ba63833f24a5)
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) to go back to the `Services` page.**
+
