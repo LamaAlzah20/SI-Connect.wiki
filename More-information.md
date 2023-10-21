@@ -7,7 +7,7 @@
 **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material) to go back to the `Upload course material` page.**
 ### Take attendance
 
-**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Solve-exercise) to go back to the `Take attendance ` page.**
+**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance) to go back to the `Take attendance ` page.**
 
 ### Create exercise
 
