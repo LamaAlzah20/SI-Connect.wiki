@@ -7,7 +7,7 @@ You can view the groups you’ve created
 # *Steps*
 1. Choose the Course
 1. choose the class you want to view the group of
-1. view group
+1. Choose the group you want to view
 
 # *Results* 
 A page containing all the groups will appear. You should be able to choose the group you want to view.
