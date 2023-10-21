@@ -22,7 +22,7 @@ The course material will be uploaded, and you can view and download it if you ar
 Hanan is an instructor who wants to upload her course material to her student's ; this is how she upload’s it
 1. Choose the Mathematics course
 2. Choose class 1 
-3. Choose the upload material button 
+3. press the upload material button 
 4. Choose Math101 file
 5. Choose that you want to allow your students to download your file
 6. Press the upload button 
