@@ -1,9 +1,9 @@
-# Summary 
+# *Summary* 
 You can create exercises for students to solve
 
-# Prerequisites 
+# *Prerequisites* 
 
-# Steps
+# *Steps*
 1. Choose the course you want to create exercises for
 2. Choose the class you want to upload exercises to
 3. Write questions
@@ -11,10 +11,10 @@ You can create exercises for students to solve
 5. if you choose auto-correct, you should enter the correct answer. 
     * For more information [click here](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information)
 
-# Results 
+# *Results* 
 exercises will be applauded for students to solve.
 
-# Example
+# *Example*
 <img width="166" alt="SCREN12" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/7ee08139-c481-4daf-9bb6-72d59ce2babb">
 <img width="166" alt="SCREN13" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/40921eeb-14d9-49d5-85ff-671e8eb29a2c">
 <img width="174" alt="SCREN14" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/4f954753-2f58-4ae3-8d27-cc4891857e78">
