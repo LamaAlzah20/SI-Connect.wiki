@@ -1,4 +1,4 @@
-# Student
+# *Student Services*
 
 [Login](https://github.com/LamaAlzah20/SI-Connect/wiki/Log-in)
 
@@ -12,7 +12,7 @@
 
 
 
-# Instructor
+# *Instructor Services*
 
 [set absence information visible](https://github.com/LamaAlzah20/SI-Connect/wiki/Set-absence-information-visible)
 
@@ -20,21 +20,21 @@
 
 [Disable live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-live-chat)
 
-[Creat list](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-list)
+[Create list](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-list)
 
-[uploud course material](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material)
+[upload course material](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material)
 
-[creat group](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-group)
+[Create group](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-group)
 
 [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
 
-[Creat exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise)
-
+[Create exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise)
 
 [View group](https://github.com/LamaAlzah20/SI-Connect/wiki/View-group)
 
 
-# Instructor and Student
+# *Instructor and Student Services*
+
 [View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-cours-material)
 
 [View absence information](https://github.com/LamaAlzah20/SI-Connect/wiki/View-absence-information)
