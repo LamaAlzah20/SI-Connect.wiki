@@ -10,7 +10,7 @@ You can view the groups you’ve created
 1. view group
 
 # *Results* 
-A page containing all the groups will appear you should be able to choose the group you want to view.
+A page containing all the groups will appear. You should be able to choose the group you want to view.
 
 # *Example*
 <img width="160" alt="SCREN10" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/6966d631-0e96-46ff-a1c1-53d0057f0d5d">
