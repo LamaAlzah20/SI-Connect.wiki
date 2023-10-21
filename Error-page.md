@@ -13,4 +13,4 @@ This page will help you deal with errors messages that you may come across while
 
 --------------------------------------------------------------------------------------------------------------------
 
-**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Table) to go back to the `Table of Content` page.**
+**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Table-of-Content) to go back to the `Table of Content` page.**
