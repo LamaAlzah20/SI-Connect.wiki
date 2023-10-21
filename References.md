@@ -18,3 +18,5 @@ It is a software directed for both instructors and students that provides servic
 How to use the program:
  1. Log in to the program
 
+<img width="401" alt="image4" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/998bf18c-3294-467e-bd5d-89cc1c8da711">
+
