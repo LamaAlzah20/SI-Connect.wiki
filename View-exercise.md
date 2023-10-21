@@ -1,22 +1,25 @@
-# *Summary*
+# *Summary* 
 
-In this task, both the student and instructor can view the exercises. 
+In this task, both the student and instructor can view absence information. 
 
-# *Prerequisites*
-* The exercises must be uploaded by the instructor 
+# *Prerequisites* 
+* The instructor has set absence information visible to student
 
-# *Step*
-1. Choose the course you want to view its exercise
-2. Choose the class you want to view its exercise. **This step is required for instructors only**
-3. Choose the exercise field button; **This step is required for students only**
-4. Choose the view exercise button; **This step is required for instructors only**
-5. Choose the exercise you want to view 
+# *Steps*
+1. Choose the course you want to view absence information 
+2. Choose the class you want to view their absence information.**This step is required for instructors only**
+3. Press the view absence information button.**This step is required for instructors only**
+4. Press the absence information field; if your instructor set absence information visible, you can view it.
+This step is required for students only
 
-# *Result*
-Exercise page appears 
-
+# *Results* 
+Absence information should appear (for students, absence information could be visible or not)
 
 # *Example*
-<img width="166" alt="SCREN19" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/9930da05-634a-4090-a7d4-fdccac8f31bb">
-<img width="188" alt="SCREN20" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/a204f3d1-9036-4526-abd4-ace8723eec09">
+<img width="165" alt="SCREN16" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/e3da525f-3ddb-454b-b5b6-aaccf1353193">
+<img width="165" alt="SCREN17" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/20a82393-c262-405a-bbb9-b263b80345bd">
+<img width="165" alt="SCREN18" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/f55e1464-330e-449d-b592-a57d6d7e4cd8">
 
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) to go back to the `Services` page.
