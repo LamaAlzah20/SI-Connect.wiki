@@ -13,8 +13,6 @@ The instructor can turn off the live chat
 2. Choose the class you want to turn off its live chat 
 3. Disable lived chat
 
-[For more information](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information)
-
 # *Result*
 
 live chat turns off.
