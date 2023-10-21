@@ -10,4 +10,4 @@
 
 5. [Error page](https://github.com/LamaAlzah20/SI-Connect/wiki/Error-page/_edit)
 
- 6.[FAQ](https://github.com/LamaAlzah20/SI-Connect/wiki/Frequency-Asked-Questions)
+6. [FAQ](https://github.com/LamaAlzah20/SI-Connect/wiki/Frequency-Asked-Questions)
