@@ -12,3 +12,8 @@ It is a software directed for both instructors and students that provides servic
 **For instructor**
 * Must be instructing this course this semester.
 * Must be instructing this class this semester.
+
+# Commands and Interface elements
+1. Log in to the application
+
+
