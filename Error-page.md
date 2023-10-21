@@ -1,10 +1,11 @@
 # _Summary_ 
 this page will help you deal with errors messages that you may come across while using the program
 
-## *login Error*
+
+# *login Error*
 
 
 | Error | handling | 
 ----------------|-------|
-|Your password is not correct please try again | You should write the password you were given from your uni|
-| you can’t log in to the app, you’re not a student of this uni| if you’re a student please check that you write your email correctly, if you’re not a student you can’t login |
+|Your password is not correct please try again | You should write the password you were given from your university|
+| you can’t log in to the app, you’re not a student of this university| if you’re a student please check that you write your email correctly, if you’re not a student you can’t login |
