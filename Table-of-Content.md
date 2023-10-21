@@ -1,7 +1,7 @@
 1. [Important information](https://github.com/LamaAlzah20/SI-Connect/wiki/Important-Information)
 
 2. [services](https://github.com/LamaAlzah20/SI-Connect/wiki/Services)
-    1. [services](https://github.com/LamaAlzah20/SI-Connect/wiki/Services)
+    1. [Log in](https://github.com/LamaAlzah20/SI-Connect/wiki/Log-in)
     1. [services](https://github.com/LamaAlzah20/SI-Connect/wiki/Services)
 
 
