@@ -4,7 +4,7 @@ this page will help you deal with errors messages that you may come across while
 ## *login Error*
 
 
-| Error | handing | 
+| Error | handling | 
 ----------------|-------|
-|aaaa | +966558698822 |
+|Your password is not correct please try again | you should write the password you were given from your uni|
 | [Email Adderss](mailto:Lamar.oa2004@gmail.com)    | +966509826184 |
