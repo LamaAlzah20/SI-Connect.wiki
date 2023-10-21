@@ -3,10 +3,12 @@
 
 **There are two Typs of question in your exercise:**
 * Multiple choice questions
+
 How to enter answer:
 1. press the circle beside the answer you want.
 
-* Essay question:
+* Essay question
+
 How to enter answer : 
 1. You tap the square under your question 
 1.  And type in your answer
