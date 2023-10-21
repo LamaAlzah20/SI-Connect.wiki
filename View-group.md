@@ -1,18 +1,18 @@
-# Summary
+# *Summary*
 You can view the groups you’ve created 
 
-# prerequisites 
+# *Prerequisites* 
 You Must create a group
 
-# steps
+# *Steps*
 1. Choose Course
 1. choose class 
 1. view group
 
-# Results 
+# *Results* 
 A page containing all the groups will appear you should be able to choose the group you want to view.
 
-# example
+# *Example*
 <img width="160" alt="SCREN10" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/6966d631-0e96-46ff-a1c1-53d0057f0d5d">
 
 
