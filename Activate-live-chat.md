@@ -3,7 +3,7 @@
 When you Activate live chat, you are allowing your students to communicate with you. 
 
 # *Prerequisites* 
-
+Must have a scheduled time with students to activate live chat
 # *Steps*
 1. Choose Course 
 2. Choose the class you want to communicate with its students
