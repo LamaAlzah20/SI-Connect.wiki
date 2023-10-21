@@ -31,4 +31,4 @@ It's an application that helps instructors and students do academic tasks such a
 
 ---------------------------------------------------------------------------------------------------------------
 
-**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Table) to go back to the `Table of Content` page.**
+**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Table-of-Content) to go back to the `Table of Content` page.**
