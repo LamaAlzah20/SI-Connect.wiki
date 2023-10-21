@@ -14,6 +14,7 @@ It is a software directed for both instructors and students that provides servic
 * Must be instructing this class this semester.
 
 # Commands and Interface elements
-1. Log in to the application
 
+How to use the program:
+ 1. Log in to the program
 
