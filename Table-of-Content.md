@@ -7,7 +7,7 @@
     4. [Solve exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Solve-exercise)
     5. [Set absence information visible](https://github.com/LamaAlzah20/SI-Connect/wiki/Set-absence-information-visible)
     6. [Activate live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Activate-live-chat)
-    7. [Disable-live-chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-live-chat)
+    7. [Disable live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-live-chat)
     8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
     8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
     8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
