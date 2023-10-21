@@ -7,9 +7,7 @@ This task allows your students to view absence information.
 # steps
 1. Choose the Course you want the student to view their absence information.
 2. Choose the class 
-3. Press the **set visible** button 
-
-[For more information](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information)
+3. Press the **set visible** button
 
 # *Results* 
 Absence information appears to the students. 
