@@ -26,9 +26,9 @@ It is a software directed for both instructors and students that provides servic
 * as an instructor these are the tasks you can do 
 
 * Instructor and student both they can 
- * view course material and download them
- * view absence information
- * view exercises
+  * view course material and download them
+  * view absence information
+  * view exercises
 
 
  
