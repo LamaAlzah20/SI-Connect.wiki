@@ -12,10 +12,7 @@ The file will be downloaded.
 
 # example
 Hanan is an instructor who wants to create a list of her student's names; this is how she creates it
-1. Choose the Mathematics course
-2. Choose class 1 
-3. choose the Create List field
-4. a file of her students who take mathematics from class 1 will be downloaded on her 
+<img width="418" alt="SCREN23" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/f0b917b2-984a-472f-a890-cf7f9f6513c9">
 
 
 
