@@ -2,7 +2,7 @@
 You can view the groups you’ve created 
 
 # *Prerequisites* 
-You Must create a group
+* You Must create a group
 
 # *Steps*
 1. Choose Course
