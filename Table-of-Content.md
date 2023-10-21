@@ -9,7 +9,7 @@
     6. [Activate live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Activate-live-chat)
     7. [Disable live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-live-chat)
     8. [Create list](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-list)
-    8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
+    8. [Upload course material](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material)
     8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
     8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 
