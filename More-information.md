@@ -56,4 +56,4 @@ If you need more help, you can contact us at this [Email address](mailto:Layan-m
 
 
 --------------------------------------------------------------------------------------
-**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Table-of-Content) to go back to the `Table of Content` page.**
+**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/SI%E2%80%90Connect) to go back to the `Table of Content` page.**
