@@ -11,7 +11,7 @@
 * Set the limit time before counting lateness for your class
  
 **The student barcode your spouse to scan:**
-* The barcode is located in the students home page containing their name information.
+* The barcode is located on the student's home page containing their name information.
 
 **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance) to go back to the `Take attendance ` page.**
 
