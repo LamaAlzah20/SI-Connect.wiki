@@ -21,7 +21,7 @@ live chat appears, and the instructor and students should be able to communicate
 
 <img width="160" alt="SCREN5" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/3fe2dca2-5ca1-4c1a-8d5e-531fd1d9b576">
 
-Hanan is an instructor who wants to activate live chat for her student's names; this is how she does it
+Hanan is an instructor who wants to activate live chat for her students; this is how she does it
 1. Choose the Mathematics course
 2. Choose class 1 
 3. Enable live chat so the student will be able to communicate with you  
