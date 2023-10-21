@@ -1,6 +1,4 @@
 
-### Log in 
-aaa
 
 ### Join Group
 
