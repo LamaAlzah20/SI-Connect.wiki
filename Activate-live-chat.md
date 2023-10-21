@@ -2,20 +2,20 @@
 
 
 # Summary 
-When you Activate live chat you are allowing your students to communicate with you 
+When you Activate live chat, you are allowing your students to communicate with you. 
 
 # prerequisites 
 
 # steps
 1. Choose Course 
-2. Choose class
-3. Enable live chat 
-4. Type the text in the chat box
-5. press sent
+2. Choose the class you want to communicate with its students
+3. Enable live chat so the student will be able to communicate with you  
+4. Type the text you want to send in the chat box
+5. press sent button
 
 
 # Results 
-live chat appears, also the instructor and students should be able to communicate with each other.
+live chat appears, and the instructor and students should be able to communicate with each other.
 
 # example
 
