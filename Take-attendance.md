@@ -11,7 +11,7 @@ You can take student attendants by scanning the student barcode.
 4. Scan the student barcode that has student information. 
 >For more information [**click here**](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information)
 
-# *Result
+# *Result*
 Attendance information is recorded in the students page.
 
 # *Example*
