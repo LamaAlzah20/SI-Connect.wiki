@@ -3,7 +3,7 @@
 You can download a list of student's names in specific classes you are instructing.
 
 # Prerequisites 
-
+The list file must be available to download 
 # Steps
 1. Choose a course
 2. Choose the class you want to create a list for 
