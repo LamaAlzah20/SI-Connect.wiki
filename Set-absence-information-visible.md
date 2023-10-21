@@ -7,7 +7,7 @@ You must take the student's absence and attendance to have absence information.
 1. Choose the Course you want the student to view their absence information.
 2. Choose the class 
 3. Press the **set visible** button 
->Want to know What the set visible button is? [Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information)
+    * Want to know What the set visible button is? [Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information)
 
 # Results 
 Absence information appears to the students. 
