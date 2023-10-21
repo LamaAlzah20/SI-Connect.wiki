@@ -8,4 +8,5 @@ It is a software directed for both instructors and students that provides servic
 * Instructors Should be giving the course so they can accesses any thing related to the course.
 * You should be logged in.
 * You should be taking this course this semester.
+
 **For instructor**
