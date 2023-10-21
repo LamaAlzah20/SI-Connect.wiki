@@ -7,7 +7,7 @@ There should be an active live chat
 
 # Steps
 1. Choose the course
-2. Choose class
+2. Choose class you want disable its live chat 
 3. Disable lived chat
 
 # Result
