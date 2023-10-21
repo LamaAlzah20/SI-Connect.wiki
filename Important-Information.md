@@ -2,7 +2,7 @@
 It's an application that helps instructors and students do academic tasks such as taking student attendance and solving exercises; you can download it on your mobile phone.
 
 
-# *Detailed over view*
+# *Detailed Overview*
 * It’s an application that provides services for instructors and students that make their activities easier (such as taking attendance by barcode).
 * The Student services we provide
    * Students can log in to the program
