@@ -11,7 +11,7 @@ There should be an active live chat
 3. Disable lived chat
 
 # *Result*
-live chat turns off, and the instructor and students.
+live chat turns off.
 
 
 # *Example*
