@@ -30,7 +30,7 @@ It is a software directed for both instructors and students that provides servic
   * view absence information
   * view exercises
 
-
+**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information)
  
 
 
