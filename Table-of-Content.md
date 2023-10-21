@@ -15,7 +15,7 @@
     8. [Create exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-exercise)
     8. [View group](https://github.com/LamaAlzah20/SI-Connect/wiki/View-group)
     8. [View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-course-material)
-8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
+    8. [View absence information](https://github.com/LamaAlzah20/SI-Connect/wiki/View-absence-information)
 8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 
 
