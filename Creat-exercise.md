@@ -2,7 +2,8 @@
 You can create exercises for students to solve
 
 # *Prerequisites* 
-You must prepare the question and answers for the exercise
+* You must prepare the questions and answers for the exercise
+
 # *Steps*
 1. Choose the course you want to create exercises for
 2. Choose the class you want to upload exercises to
