@@ -3,4 +3,5 @@
 It is a software directed for both instructors and students that provides services to help make their academic activities easier.
 
 # Background Information
- 
+Student Should have an assigned email adders so they can log in to the program.
+Instructors Should be giving the course so they can accesses any thing related to the course.
