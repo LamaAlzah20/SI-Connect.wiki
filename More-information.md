@@ -1,5 +1,6 @@
-### Tutorial Video
-[Welcome to the TechnicalWriting wiki!](https://youtu.be/QtS6y1mKPbE?si=m8YhfjaTL8cQMf78)
+### Video Tutorial 
+
+[Video Tutorial](https://youtu.be/QtS6y1mKPbE?si=m8YhfjaTL8cQMf78)
 
 ### Solve exercise
 
