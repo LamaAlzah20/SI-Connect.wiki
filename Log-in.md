@@ -5,7 +5,6 @@ As a new student, you can log in to the program, this helps you to access the pr
 # *Prerequisites*
 
 * You Must have an assigned email and password from your university.
-   * [**For More information**](https://github.com/LamaAlzah20/SI-Connect/wiki/More-information)
 
 # *Steps*
 
