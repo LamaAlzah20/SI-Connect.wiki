@@ -20,3 +20,6 @@ How to use the program:
 
 <img width="401" alt="image4" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/998bf18c-3294-467e-bd5d-89cc1c8da711">
 
+<img width="398" alt="image5" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/74784130-feab-45d1-8bfd-8cdfca748674">
+
+
