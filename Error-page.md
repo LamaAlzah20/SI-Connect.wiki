@@ -7,4 +7,4 @@ this page will help you deal with errors messages that you may come across while
 | Error | handling | 
 ----------------|-------|
 |Your password is not correct please try again | You should write the password you were given from your uni|
-| [Email Adderss](mailto:Lamar.oa2004@gmail.com)    | +966509826184 |
+| you can’t log in to the app, you’re not a student of this uni| if you’re a student please check that you write your email correctly, if you’re not a student you can’t login |
