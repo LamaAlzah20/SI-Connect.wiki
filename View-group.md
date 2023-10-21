@@ -6,7 +6,7 @@ You can view the groups you’ve created
 
 # *Steps*
 1. Choose Course
-1. choose class 
+1. choose the class you want to view the group of
 1. view group
 
 # *Results* 
