@@ -35,7 +35,7 @@
 
 # *Instructor and Student Services*
 
-[View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-cours-material)
+[View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-course-material)
 
 [View absence information](https://github.com/LamaAlzah20/SI-Connect/wiki/View-absence-information)
 
