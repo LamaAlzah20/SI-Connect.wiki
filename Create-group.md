@@ -2,6 +2,7 @@
 You can create a group for each class you are instructing
 
 # *Prerequisites* 
+* Must know what classes to put in groups
 
 # *Steps*
 1. Choose the course you are instructing 
