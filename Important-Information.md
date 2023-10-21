@@ -28,3 +28,6 @@ It's an application that helps instructors and students do academic tasks such a
 
 # *Example*
 **such as** the Blackboard application and  Umm Al-qura University application
+
+---------------------------------------------------------------------------------
+You can go back to the Table of Content page,[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Table)
