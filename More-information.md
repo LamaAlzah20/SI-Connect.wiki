@@ -30,6 +30,7 @@ How to enter answer :
 **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance) to go back to the `Take attendance ` page.**
 
 ### Create exercise
+<img width="140" alt="image2" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/95f9a129-543e-4e1c-b963-9c81bc2702d5">
 
 
 
