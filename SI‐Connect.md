@@ -2,7 +2,7 @@
 1. [Important information](https://github.com/LamaAlzah20/SI-Connect/wiki/Important-Information)
 
 2. [services](https://github.com/LamaAlzah20/SI-Connect/wiki/Services)
-    *  [Log in](https://github.com/LamaAlzah20/SI-Connect/wiki/Log-in)
+    1. [Log in](https://github.com/LamaAlzah20/SI-Connect/wiki/Log-in)
     *  [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
     *  [Communicate with instructor by live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Communicate-with-instructor-by-live-chat)
     *  [Solve exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Solve-exercise)
