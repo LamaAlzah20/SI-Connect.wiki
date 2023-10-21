@@ -9,14 +9,14 @@
     6. [Activate live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Activate-live-chat)
     7. [Disable live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-live-chat)
     8. [Create list](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-list)
-    8. [Upload course material](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material)
-    8. [Create group](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-group)
-    8. [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
-    8. [Create exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-exercise)
-    8. [View group](https://github.com/LamaAlzah20/SI-Connect/wiki/View-group)
-    8. [View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-course-material)
-    8. [View absence information](https://github.com/LamaAlzah20/SI-Connect/wiki/View-absence-information)
-8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
+    9. [Upload course material](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material)
+    10. [Create group](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-group)
+    11. [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
+    12. [Create exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-exercise)
+    13. [View group](https://github.com/LamaAlzah20/SI-Connect/wiki/View-group)
+    14. [View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-course-material)
+    15. [View absence information](https://github.com/LamaAlzah20/SI-Connect/wiki/View-absence-information)
+    16. [View exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/View-exercise)
 
 
 
