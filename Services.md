@@ -4,7 +4,7 @@
 
 [Join group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 
-[Communicate with instructor live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Communicate-with-instructor-live-chat)
+[Communicate with instructor live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Communicate-with-instructor-by-live-chat)
 
 [Solve exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Solve-exercise)
 
