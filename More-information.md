@@ -2,6 +2,8 @@
 
 [Video Tutorial](https://youtu.be/QtS6y1mKPbE?si=m8YhfjaTL8cQMf78)
 
+------------------------------------------------------------------------------
+
 ### Solve exercise
 
 **There are two Typs of question in your exercise:**
@@ -17,11 +19,17 @@ How to enter answer :
 1.  And type in your answer
 
 **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Solve-exercise) to go back to the `Solve exercise` page.**
+
+------------------------------------------------------------------------------------------------------------------------
+
 ### Upload course material
 <img width="185" alt="image" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/93a11549-d079-4131-bcea-2420efe48d0a">
 
 
 **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material) to go back to the `Upload course material` page.**
+
+-----------------------------------------------------------------------------------------------------------------------------
+
 ### Take attendance
 
 **to set lateness time:**
@@ -32,10 +40,10 @@ How to enter answer :
 
 **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance) to go back to the `Take attendance ` page.**
 
+-----------------------------------------------------------------------------------------------------------------------
+
 ### Create exercise
 <img width="180" alt="image3" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/6148330f-2f62-447b-8296-a0997ce3cc00">
-
-
 
 **[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-exercise) to go back to the `Create exercise` page.**
 
