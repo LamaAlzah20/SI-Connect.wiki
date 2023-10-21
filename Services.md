@@ -40,3 +40,7 @@
 [View absence information](https://github.com/LamaAlzah20/SI-Connect/wiki/View-absence-information)
 
 [View exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/View-exercise)
+
+--------------------------------------------------------------------------------------------------------------------
+
+**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Table) to go back to the `Table of Content` page.**
