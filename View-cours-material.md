@@ -13,7 +13,7 @@ In this task, both the student and instructor can view course material (content)
 # *Result* 
 View and download course material.
 
-# Example
+# *Example*
 ![WhatsApp_Image_2023-10-21_at_14 13 09_91a07a49-removebg-preview](https://github.com/LamaAlzah20/SI-Connect/assets/143488673/48f9e5b1-cffb-415f-a0b6-ba63833f24a5)
 
 -------------------------------------------------------------------------------------------------------------------------------------------
