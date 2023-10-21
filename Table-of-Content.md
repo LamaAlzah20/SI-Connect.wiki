@@ -11,7 +11,7 @@
     8. [Create list](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-list)
     8. [Upload course material](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material)
     8. [Create group](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-group)
-    8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
+    8. [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
 8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 8. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
