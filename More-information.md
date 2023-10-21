@@ -8,7 +8,8 @@
 ### Take attendance
 
 **to set lateness time:**
-* Set the limit time before counting lateness for your class 
+* Set the limit time before counting lateness for your class
+ 
 **The student barcode your spouse to scan:**
 * The barcode is located in the students home page containing their name information.
 
