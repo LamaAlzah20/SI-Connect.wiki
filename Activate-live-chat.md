@@ -1,6 +1,4 @@
 
-
-
 # Summary 
 When you Activate live chat, you are allowing your students to communicate with you. 
 
