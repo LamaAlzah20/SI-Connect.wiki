@@ -20,9 +20,12 @@
         7. [Take attendance](https://github.com/LamaAlzah20/SI-Connect/wiki/Take-attendance)
         8. [Create exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-exercise)
         9. [View group](https://github.com/LamaAlzah20/SI-Connect/wiki/View-group)
-        10. [View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-course-material)
-        11. [View absence information](https://github.com/LamaAlzah20/SI-Connect/wiki/View-absence-information)
-        12. [View exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/View-exercise)
+
+     * Instructor and Student services  
+
+         1. [View course material](https://github.com/LamaAlzah20/SI-Connect/wiki/View-course-material)
+         2. [View absence information](https://github.com/LamaAlzah20/SI-Connect/wiki/View-absence-information)
+         3. [View exercise](https://github.com/LamaAlzah20/SI-Connect/wiki/View-exercise)
 
 
 
