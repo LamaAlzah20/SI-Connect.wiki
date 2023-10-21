@@ -1,6 +1,5 @@
 ### Tutorial Video
-[![Watch the video]
-(https://img.youtube.com/vi/m8YhfjaTL8cQMf78/hqdefault.jpg)](https://www.youtube.com/embed/m8YhfjaTL8cQMf78)
+[Welcome to the TechnicalWriting wiki!](https://youtu.be/QtS6y1mKPbE?si=m8YhfjaTL8cQMf78)
 
 ### Solve exercise
 
