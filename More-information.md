@@ -1,3 +1,6 @@
+### Tutorial Video
+[![Watch the video]
+(https://img.youtube.com/vi/<m8YhfjaTL8cQMf78>/hqdefault.jpg)](https://www.youtube.com/embed/<m8YhfjaTL8cQMf78>)
 
 ### Solve exercise
 
