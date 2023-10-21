@@ -27,3 +27,7 @@ It is a software directed for both instructors and students that provides servic
 
 Instructor and student both they can 
  
+
+
+--------------------------------------------------------------------------------------
+**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/SI%E2%80%90Connect) to go back to the `Table of Content` page.**
