@@ -2,7 +2,7 @@
 In this task, both the student and instructor can view course material (content)
 
 # *Prerequisites* 
-There should be an uploaded content 
+* There should be an uploaded content 
 
 # *Steps*
 1. Choose the course you want to view its material 
