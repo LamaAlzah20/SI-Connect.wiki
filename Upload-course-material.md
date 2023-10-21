@@ -2,7 +2,7 @@
 You can upload content for students to view or download 
 
 # *Prerequisites* 
-You should have content to display to students 
+* You should have content to display to students 
 
 # *Steps*
 1. Choose the course you want to upload material to
