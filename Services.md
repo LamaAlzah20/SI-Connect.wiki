@@ -20,7 +20,7 @@
 
 [Disable live chat](https://github.com/LamaAlzah20/SI-Connect/wiki/Disable-live-chat)
 
-[Create list](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-list)
+[Create list](https://github.com/LamaAlzah20/SI-Connect/wiki/Create-list)
 
 [upload course material](https://github.com/LamaAlzah20/SI-Connect/wiki/Upload-course-material)
 
