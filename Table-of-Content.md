@@ -2,7 +2,7 @@
 
 2. [services](https://github.com/LamaAlzah20/SI-Connect/wiki/Services)
     1. [Log in](https://github.com/LamaAlzah20/SI-Connect/wiki/Log-in)
-    1. [services](https://github.com/LamaAlzah20/SI-Connect/wiki/Services)
+    2. [Join Group](https://github.com/LamaAlzah20/SI-Connect/wiki/Join-group)
 
 
 
