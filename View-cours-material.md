@@ -14,3 +14,7 @@ There should be an uploaded content
 View and download course material.
 
 # Example
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) to go back to the `Services` page.**
