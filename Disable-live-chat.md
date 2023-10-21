@@ -16,7 +16,7 @@ live chat disappears, also the instructor and students can no longer able to com
 
 # Example
 
-
+Like umm al Qura University website, and Black Board application 
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
