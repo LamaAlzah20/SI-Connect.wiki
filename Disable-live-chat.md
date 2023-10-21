@@ -3,7 +3,7 @@ The instructor can turn off the live chat
 
 
 # *Prerequisites*
-There should be an active live chat
+* There should be an active live chat
 
 # *Steps*
 1. Choose the course
