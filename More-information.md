@@ -8,14 +8,14 @@
 ### Take attendance
 
 
-### Creat exercise
+### Create exercise
 
 
 
 
 
 ### Contact us
-If you need more help, you can contact us at this [Email address](mailto:Layan-mmon2003@hotmail.com) 
+If you need more help, you can contact us at this [Email address](mailto: Layan-mmon2003@hotmail.com) 
 
 
 
