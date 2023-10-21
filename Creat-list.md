@@ -12,7 +12,7 @@ The file will be downloaded.
 
 # example
 Hanan is an instructor who wants to create a list of her student's names; this is how she creates it
-<img width="418" alt="SCREN23" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/f0b917b2-984a-472f-a890-cf7f9f6513c9">
+<img width="418" alt="SCREN23" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/0ef9fd82-49f5-46f6-bec4-df2c0c6a69a5">
 
 
 
