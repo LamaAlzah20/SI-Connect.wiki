@@ -13,7 +13,7 @@
 
 
 
-**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Solve-exercise) to go back to the `Create exercise` page.**
+**[Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Creat-exercise) to go back to the `Create exercise` page.**
 
 ### Contact us
 If you need more help, you can contact us at this [Email address](mailto: Layan-mmon2003@hotmail.com) 
