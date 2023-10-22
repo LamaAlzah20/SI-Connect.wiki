@@ -1,3 +1,4 @@
+
 # *Summary* 
 
 In this task, both the student and instructor can view their exercise. 
@@ -16,9 +17,10 @@ In this task, both the student and instructor can view their exercise.
 The exercise page appears for user
 
 # *Example*
-<img width="165" alt="SCREN16" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/e3da525f-3ddb-454b-b5b6-aaccf1353193">
-<img width="165" alt="SCREN17" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/20a82393-c262-405a-bbb9-b263b80345bd">
-<img width="165" alt="SCREN18" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/f55e1464-330e-449d-b592-a57d6d7e4cd8">
+![IMG_5304 1533](https://github.com/LamaAlzah20/SI-Connect/assets/131850443/dc8eac00-cbac-41ad-b8d2-a509f99fe2cf)
+![IMG_5305 1535](https://github.com/LamaAlzah20/SI-Connect/assets/131850443/b4903ec1-7c0d-400f-9203-cd75ac757346)
+![IMG_5306 1537](https://github.com/LamaAlzah20/SI-Connect/assets/131850443/d4e16721-e721-4abc-ac3a-30246503e592)
+
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
