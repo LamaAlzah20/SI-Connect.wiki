@@ -1,19 +1,17 @@
 # *Summary* 
 
-In this task, both the student and instructor can view absence information. 
+In this task, both the student and instructor can view their exercise. 
 
 # *Prerequisites* 
-* The instructor has set absence information visible to student
+* the exercise must be uploaded from instructor 
 
 # *Steps*
-1. Choose the course you want to view absence information 
-2. Choose the class you want to view their absence information.**This step is required for instructors only**
-3. Press the view absence information button.**This step is required for instructors only**
-4. Press the absence information field; if your instructor set absence information visible, you can view it.
-This step is required for students only
+1. Choose the course you want to view its exercise 
+2. Choose the class you want to view their exercise.**This step is required for instructors only**
+3. Press on the exercise you want to veiw
 
 # *Results* 
-Absence information should appear (for students, absence information could be visible or not)
+The exercise page appears for user
 
 # *Example*
 <img width="165" alt="SCREN16" src="https://github.com/LamaAlzah20/SI-Connect/assets/143923978/e3da525f-3ddb-454b-b5b6-aaccf1353193">
