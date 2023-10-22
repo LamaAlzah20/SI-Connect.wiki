@@ -8,6 +8,8 @@ In this task, both the student and instructor can view their exercise.
 # *Steps*
 1. Choose the course you want to view its exercise 
 2. Choose the class you want to view their exercise.**This step is required for instructors only**
+3. press the exercise field button. **This step is required for students only**
+4. Press the view exercise button. **This step is required for instructors only**
 3. Press on the exercise you want to veiw
 
 # *Results* 
