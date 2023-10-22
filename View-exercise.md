@@ -17,11 +17,14 @@ In this task, both the student and instructor can view their exercise.
 The exercise page appears for user
 
 # *Example*
-![IMG_5304 1533](https://github.com/LamaAlzah20/SI-Connect/assets/131850443/dc8eac00-cbac-41ad-b8d2-a509f99fe2cf)
-![IMG_5305 1535](https://github.com/LamaAlzah20/SI-Connect/assets/131850443/b4903ec1-7c0d-400f-9203-cd75ac757346)
-![IMG_5306 1537](https://github.com/LamaAlzah20/SI-Connect/assets/131850443/d4e16721-e721-4abc-ac3a-30246503e592)
+
+<img width="150" alt="Screenshot 2023-10-22 141646" src="https://github.com/LamaAlzah20/SI-
+<img width="150" alt="Screenshot 2023-10-22 141659" src="https://github.com/LamaAlzah20/SI-Connect/assets/143488673/426e2baf-1b93-4685-b7dc-3edf69da6b2b">
+<img width="150" alt="Screenshot 2023-10-22 141653" src="https://github.com/LamaAlzah20/SI-Connect/assets/143488673/e7d5c747-df55-4a79-8334-a5270050a6b1">
+Connect/assets/143488673/aa819f7d-ee51-4635-bcf6-25df9f6d4637">
 
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 [Click here](https://github.com/LamaAlzah20/SI-Connect/wiki/Services) to go back to the `Services` page.
+
