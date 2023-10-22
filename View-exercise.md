@@ -18,10 +18,13 @@ The exercise page appears for user
 
 # *Example*
 
-<img width="150" alt="Screenshot 2023-10-22 141646" src="https://github.com/LamaAlzah20/SI-
-<img width="150" alt="Screenshot 2023-10-22 141659" src="https://github.com/LamaAlzah20/SI-Connect/assets/143488673/426e2baf-1b93-4685-b7dc-3edf69da6b2b">
-<img width="150" alt="Screenshot 2023-10-22 141653" src="https://github.com/LamaAlzah20/SI-Connect/assets/143488673/e7d5c747-df55-4a79-8334-a5270050a6b1">
-Connect/assets/143488673/aa819f7d-ee51-4635-bcf6-25df9f6d4637">
+<img width="150" alt="Screenshot 2023-10-22 141646" src="https://github.com/LamaAlzah20/SI-Connect/assets/143488673/5693617f-8a73-433e-a7c2-0c165cbd91e1">
+
+
+<img width="150" alt="Screenshot 2023-10-22 141653" src="https://github.com/LamaAlzah20/SI-Connect/assets/143488673/2044539b-d370-47c0-b62d-dd510a80707f">
+
+<img width="150" alt="Screenshot 2023-10-22 141659" src="https://github.com/LamaAlzah20/SI-Connect/assets/143488673/ba3ea043-9acf-4bff-a316-c8c4815c63b9">
+
 
 
 -------------------------------------------------------------------------------------------------------------------------------------------
